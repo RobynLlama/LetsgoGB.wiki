@@ -1,16 +1,15 @@
 # LetsGoGB Project ReadMe
 
 ## Table of Contents
-* [Starter Mons](#StartMon)
-* [Safari Game Mode](#GameMode)
-* [Imposter Battles](#ImpBattles)
-* [Earning Experience and Money](#ExpMone)
-* [Pokeball Update](#BallUpdt)
-* [Known Issues](#Issues)
-* [See Also / Whatever](#SeeAlso)
+* [Starter Mons](#Starter-Mons)
+* [Safari Game Mode](#Safari-Game-Mode)
+* [Imposter Battles](#Imposter-Battles)
+* [Earning Experience and Money](#Earning-Experience-and-Money)
+* [Pokeball Update](#Pokeball-Update)
+* [Known Issues](#Known-Issues)
+* [See Also / Whatever](#See-Also--Whatever)
 
 ## Starter Mons
-<a name="StartMon"></a>
 You are restricted to only choose the middle starter. LetsGoEeveeGB gets Eevee and
 LetsGoPikachuGB predictably gets Pikachu. Your rival will get the opposite mon you
 do and each time you start a new game he will pick a different party to use with
@@ -18,7 +17,6 @@ Pikachu or a different Eeveelution for his Eevee. (There are only 3 parties he c
 choose from so don't be surprised to see the same one across multiple games)
 
 ## Safari Game Mode
-<a name="GameMode"></a>
 All wild battles are now done in the Safari Game Mode style. The BALL option is now
 linked to the player's inventory of Great Balls rather than 30 Safari Balls. If there
 are no balls in your inventory you can still throw bait or rocks but doing so is
@@ -27,13 +25,11 @@ likely be replaced in a future update. Running will always work so at least cave
 full of Zubat will be a bit less annoying :]
 
 ## Imposter Battles
-<a name="ImpBattles"></a>
 Dittos have been removed from all maps. How will you find one now? Hey, Maybe you're
 just imagining things but that wild pokemon doesn't quite look right. Something is 
 just.. off. Maybe you should catch it!
 
 ## Earning Experience and Money
-<a name="ExpMone"></a>
 When catching a wild pokemon all pokemon in your party will gain split XP as though
 the party size were 3. Trainer battles work the same as usual. The RELEASE option
 in pokecenter boxes has been replaced with TRANSFER which gives the selected pokemon
@@ -42,7 +38,6 @@ prompt for what goodies you got but hopefully I can change that in the future. Y
 are always guaranteed at 1 ball returned from a TRANSFER.
 
 ## Pokeball Update
-<a name="BallUpdt"></a>
 Great Balls are actually re-named to Poke ball because I like it better. They are still
 great balls in terms of catch rate, this is a name-only change. All other balls have
 been removed from the game (including the master ball) which means, at present, there
@@ -51,7 +46,6 @@ options that really suck, seriously, you should probably not use them on anythin
 actually want to catch. 
 
 ## Known Issues
-<a name="Issues"></a>
 Legendary Pokemon can flee just like anything else which will clear them from the map.
 Always save before trying to capture a legendary. This will be addressed in a future
 update.
@@ -65,7 +59,6 @@ experience points for its own capture. Yea.. that's weird. I know where the flag
 but I'm currently using a jenky method to make experience work so deal with it.
 
 ## See Also / Whatever
-<a name="SeeAlso"></a>
 Project Home: https://github.com/Crunchepillar/LetsGoGB/ (report bugs and send me heart emojis)
 Also check out the CoolPeoples.md (its a text file)
 
