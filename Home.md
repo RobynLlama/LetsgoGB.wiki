@@ -9,6 +9,10 @@
 * [Known Issues](#Known-Issues)
 * [See Also / Whatever](#See-Also--Whatever)
 
+>Note:
+>
+>Saves from regular Red/Blue will not work. I changed the SRAM so it will just say that your save is corrupted :[
+
 ## Starter Mons
 You are restricted to only choose the middle starter. LetsGoEeveeGB gets Eevee and
 LetsGoPikachuGB predictably gets Pikachu. Your rival will get the opposite mon you
@@ -61,5 +65,3 @@ but I'm currently using a jenky method to make experience work so deal with it.
 ## See Also / Whatever
 Project Home: https://github.com/Crunchepillar/LetsGoGB/ (report bugs and send me heart emojis)
 Also check out the CoolPeoples.md (its a text file)
-
-	Note:  Saves from regular Red/Blue will not work. I changed the SRAM so it will just say that your save is corrupted :[
